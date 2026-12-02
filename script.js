@@ -792,4 +792,3 @@ btnSound.addEventListener('click', () => {
 window.onload = () => {
   requestAnimationFrame(mainLoop);
 };
-```[cite: 1]
